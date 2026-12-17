@@ -1,0 +1,17 @@
+# Main pipeline dependencies, at the versions installed in the development
+# environment.
+rdkit==2025.9.5
+gemmi==0.7.5
+MDAnalysis==2.10.0
+prolif==2.2.0
+dimorphite_dl==2.0.2
+pdb2pqr==3.7.1
+rcsb-api==1.5.0
+numpy==2.4.2
+scipy==1.18.0
+scikit-learn==1.9.0
+networkx==3.6.1
+requests==2.32.5
+biopython==1.88
+# Only for the DataWarrior exports (also needs DataWarrior itself installed)
+jpype1==1.7.1

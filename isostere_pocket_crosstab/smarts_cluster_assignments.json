@@ -1,0 +1,2541 @@
+[
+ {
+  "cluster_id": 0,
+  "size": 2,
+  "total_n_pairs": 364,
+  "representative_smiles": "cC(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#8-]",
+  "representative_name": "Carboxylate",
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#8-]",
+   "[#6]-[#6](=[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "cC(=O)[O-]",
+   "CC(=O)C(=O)[O-]"
+  ],
+  "member_n": [
+   360,
+   4
+  ]
+ },
+ {
+  "cluster_id": 1,
+  "size": 1,
+  "total_n_pairs": 151,
+  "representative_smiles": "c[O-]",
+  "representative_smarts": "[#6]-[#8-]",
+  "representative_name": "Alkoxide / phenolate",
+  "member_smarts": [
+   "[#6]-[#8-]"
+  ],
+  "member_smiles": [
+   "c[O-]"
+  ],
+  "member_n": [
+   151
+  ]
+ },
+ {
+  "cluster_id": 2,
+  "size": 1,
+  "total_n_pairs": 115,
+  "representative_smiles": "CO",
+  "representative_smarts": "[#6]-[#8]",
+  "representative_name": "Alcohol / ether oxygen",
+  "member_smarts": [
+   "[#6]-[#8]"
+  ],
+  "member_smiles": [
+   "CO"
+  ],
+  "member_n": [
+   115
+  ]
+ },
+ {
+  "cluster_id": 3,
+  "size": 1,
+  "total_n_pairs": 69,
+  "representative_smiles": "c=O",
+  "representative_smarts": "[#6]=[#8]",
+  "representative_name": "Ketone / aldehyde",
+  "member_smarts": [
+   "[#6]=[#8]"
+  ],
+  "member_smiles": [
+   "c=O"
+  ],
+  "member_n": [
+   69
+  ]
+ },
+ {
+  "cluster_id": 4,
+  "size": 2,
+  "total_n_pairs": 68,
+  "representative_smiles": "COS(=O)(=O)[N-]C(C)=O",
+  "representative_smarts": "[#6]-[#8]-[#16](=[#8])(=[#8])-[#7-]-[#6](-[#6])=[#8]",
+  "representative_name": "Acylsulfamate",
+  "member_smarts": [
+   "[#6]-[#8]-[#16](=[#8])(=[#8])-[#7-]-[#6](-[#6])=[#8]",
+   "[#6]-[#6](=[#8])-[#7-]-[#16](=[#8])(=[#8])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "COS(=O)(=O)[N-]C(C)=O",
+   "cC(=O)[N-]S(=O)(=O)OC"
+  ],
+  "member_n": [
+   59,
+   9
+  ]
+ },
+ {
+  "cluster_id": 5,
+  "size": 3,
+  "total_n_pairs": 65,
+  "representative_smiles": "cNC(c)=O",
+  "representative_smarts": "[#6]-[#7]-[#6](-[#6])=[#8]",
+  "representative_name": "Amide (N-substituted)",
+  "member_smarts": [
+   "[#6]-[#7]-[#6](-[#6])=[#8]",
+   "[#6]-[#6](=[#8])-[#7]-[#6]",
+   "[#6]-[#7]-[#6](=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "cNC(c)=O",
+   "CC(=O)NC",
+   "cNC(=O)C"
+  ],
+  "member_n": [
+   38,
+   23,
+   4
+  ]
+ },
+ {
+  "cluster_id": 6,
+  "size": 1,
+  "total_n_pairs": 48,
+  "representative_smiles": "CB(O)O",
+  "representative_smarts": "[#6]-[#5](-[#8])-[#8]",
+  "representative_name": "Boronic acid",
+  "member_smarts": [
+   "[#6]-[#5](-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "CB(O)O"
+  ],
+  "member_n": [
+   48
+  ]
+ },
+ {
+  "cluster_id": 7,
+  "size": 1,
+  "total_n_pairs": 40,
+  "representative_smiles": "cnc",
+  "representative_smarts": "[#6]:[#7]:[#6]",
+  "representative_name": "Aromatic N (pyridine-like)",
+  "member_smarts": [
+   "[#6]:[#7]:[#6]"
+  ],
+  "member_smiles": [
+   "cnc"
+  ],
+  "member_n": [
+   40
+  ]
+ },
+ {
+  "cluster_id": 8,
+  "size": 1,
+  "total_n_pairs": 40,
+  "representative_smiles": "c1c[n-]nn1",
+  "representative_smarts": "[#6]1:[#6]:[#7-]:[#7]:[#7]:1",
+  "representative_name": "Tetrazolate",
+  "member_smarts": [
+   "[#6]1:[#6]:[#7-]:[#7]:[#7]:1"
+  ],
+  "member_smiles": [
+   "c1c[n-]nn1"
+  ],
+  "member_n": [
+   40
+  ]
+ },
+ {
+  "cluster_id": 9,
+  "size": 2,
+  "total_n_pairs": 37,
+  "representative_smiles": "cS(=O)(=O)C",
+  "representative_smarts": "[#6]-[#16](=[#8])(=[#8])-[#6]",
+  "representative_name": "Sulfone",
+  "member_smarts": [
+   "[#6]-[#16](=[#8])(=[#8])-[#6]",
+   "[#6]-[#16](-[#6])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "cS(=O)(=O)C",
+   "CS(C)(=O)=O"
+  ],
+  "member_n": [
+   34,
+   3
+  ]
+ },
+ {
+  "cluster_id": 10,
+  "size": 1,
+  "total_n_pairs": 37,
+  "representative_smiles": "CNC(=O)NC",
+  "representative_smarts": "[#6]-[#7]-[#6](=[#8])-[#7]-[#6]",
+  "representative_name": "Urea",
+  "member_smarts": [
+   "[#6]-[#7]-[#6](=[#8])-[#7]-[#6]"
+  ],
+  "member_smiles": [
+   "CNC(=O)NC"
+  ],
+  "member_n": [
+   37
+  ]
+ },
+ {
+  "cluster_id": 11,
+  "size": 4,
+  "total_n_pairs": 23,
+  "representative_smiles": "cC(=O)[NH+](C)C",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#7+](-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#7+](-[#6])-[#6]",
+   "[#6]-[#6](=[#8])-[#7@@H+](-[#6])-[#6]",
+   "[#6]-[#6](=[#8])-[#7@H+](-[#6])-[#6]",
+   "[#6]-[#7+](-[#6](-[#6])=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "cC(=O)[NH+](C)C",
+   "cC(=O)[N@@H+](C)C",
+   "cC(=O)[N@H+](c)C",
+   "C[NH+](C(C)=O)C"
+  ],
+  "member_n": [
+   14,
+   5,
+   3,
+   1
+  ]
+ },
+ {
+  "cluster_id": 12,
+  "size": 1,
+  "total_n_pairs": 23,
+  "representative_smiles": "cOC",
+  "representative_smarts": "[#6]-[#8]-[#6]",
+  "representative_name": "Ether",
+  "member_smarts": [
+   "[#6]-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "cOC"
+  ],
+  "member_n": [
+   23
+  ]
+ },
+ {
+  "cluster_id": 13,
+  "size": 1,
+  "total_n_pairs": 23,
+  "representative_smiles": "cC(=O)[N-]NS(c)(=O)=O",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#7-]-[#7]-[#16](-[#6])(=[#8])=[#8]",
+  "representative_name": "Acylsulfonyl-hydrazide",
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#7-]-[#7]-[#16](-[#6])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "cC(=O)[N-]NS(c)(=O)=O"
+  ],
+  "member_n": [
+   23
+  ]
+ },
+ {
+  "cluster_id": 14,
+  "size": 1,
+  "total_n_pairs": 21,
+  "representative_smiles": "cn[n-]c",
+  "representative_smarts": "[#6]:[#7]:[#7-]:[#6]",
+  "representative_name": "Pyrazolate",
+  "member_smarts": [
+   "[#6]:[#7]:[#7-]:[#6]"
+  ],
+  "member_smiles": [
+   "cn[n-]c"
+  ],
+  "member_n": [
+   21
+  ]
+ },
+ {
+  "cluster_id": 15,
+  "size": 1,
+  "total_n_pairs": 21,
+  "representative_smiles": "cC=O",
+  "representative_smarts": "[#6]-[#6]=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]=[#8]"
+  ],
+  "member_smiles": [
+   "cC=O"
+  ],
+  "member_n": [
+   21
+  ]
+ },
+ {
+  "cluster_id": 16,
+  "size": 1,
+  "total_n_pairs": 20,
+  "representative_smiles": "cC#N",
+  "representative_smarts": "[#6]-[#6]#[#7]",
+  "representative_name": "Nitrile",
+  "member_smarts": [
+   "[#6]-[#6]#[#7]"
+  ],
+  "member_smiles": [
+   "cC#N"
+  ],
+  "member_n": [
+   20
+  ]
+ },
+ {
+  "cluster_id": 17,
+  "size": 1,
+  "total_n_pairs": 18,
+  "representative_smiles": "cS(N)(=O)=O",
+  "representative_smarts": "[#6]-[#16](-[#7])(=[#8])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16](-[#7])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "cS(N)(=O)=O"
+  ],
+  "member_n": [
+   18
+  ]
+ },
+ {
+  "cluster_id": 18,
+  "size": 1,
+  "total_n_pairs": 16,
+  "representative_smiles": "CS(=O)(=O)[O-]",
+  "representative_smarts": "[#6]-[#16](=[#8])(=[#8])-[#8-]",
+  "representative_name": "Sulfonate",
+  "member_smarts": [
+   "[#6]-[#16](=[#8])(=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CS(=O)(=O)[O-]"
+  ],
+  "member_n": [
+   16
+  ]
+ },
+ {
+  "cluster_id": 19,
+  "size": 1,
+  "total_n_pairs": 16,
+  "representative_smiles": "cnnc",
+  "representative_smarts": "[#6]:[#7]:[#7]:[#6]",
+  "representative_name": "Pyrazole / imidazole N",
+  "member_smarts": [
+   "[#6]:[#7]:[#7]:[#6]"
+  ],
+  "member_smiles": [
+   "cnnc"
+  ],
+  "member_n": [
+   16
+  ]
+ },
+ {
+  "cluster_id": 20,
+  "size": 4,
+  "total_n_pairs": 14,
+  "representative_smiles": "C[N@@H+](C=O)C",
+  "representative_smarts": "[#6]-[#7@@H+](-[#6]=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7@@H+](-[#6]=[#8])-[#6]",
+   "[#6]-[#7+](-[#6]=[#8])-[#6]",
+   "[#6]-[#7@H+](-[#6])-[#6]=[#8]",
+   "[#6]-[#7@H+](-[#6]=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "C[N@@H+](C=O)C",
+   "C[NH+](C=O)C",
+   "c[N@H+](C)C=O",
+   "C[N@H+](C=O)C"
+  ],
+  "member_n": [
+   11,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 21,
+  "size": 2,
+  "total_n_pairs": 14,
+  "representative_smiles": "cC(=O)C",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#6]",
+   "[#6]-[#6](-[#6])=[#8]"
+  ],
+  "member_smiles": [
+   "cC(=O)C",
+   "cC(C)=O"
+  ],
+  "member_n": [
+   8,
+   6
+  ]
+ },
+ {
+  "cluster_id": 22,
+  "size": 2,
+  "total_n_pairs": 13,
+  "representative_smiles": "cS(=O)(=O)[N-]C(C)=O",
+  "representative_smarts": "[#6]-[#16](=[#8])(=[#8])-[#7-]-[#6](-[#6])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16](=[#8])(=[#8])-[#7-]-[#6](-[#6])=[#8]",
+   "[#6]-[#6](=[#8])-[#7-]-[#16](-[#6])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "cS(=O)(=O)[N-]C(C)=O",
+   "cC(=O)[N-]S(c)(=O)=O"
+  ],
+  "member_n": [
+   8,
+   5
+  ]
+ },
+ {
+  "cluster_id": 23,
+  "size": 1,
+  "total_n_pairs": 13,
+  "representative_smiles": "c[n-]c",
+  "representative_smarts": "[#6]:[#7-]:[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#7-]:[#6]"
+  ],
+  "member_smiles": [
+   "c[n-]c"
+  ],
+  "member_n": [
+   13
+  ]
+ },
+ {
+  "cluster_id": 24,
+  "size": 2,
+  "total_n_pairs": 12,
+  "representative_smiles": "COB(O)C",
+  "representative_smarts": "[#6]-[#8]-[#5](-[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#5](-[#8])-[#6]",
+   "[#6]-[#5](-[#8])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "COB(O)C",
+   "cB(O)OC"
+  ],
+  "member_n": [
+   7,
+   5
+  ]
+ },
+ {
+  "cluster_id": 25,
+  "size": 3,
+  "total_n_pairs": 10,
+  "representative_smiles": "C[NH2+]S(=O)(=O)[N-]C(C)=O",
+  "representative_smarts": "[#6]-[#7+]-[#16](=[#8])(=[#8])-[#7-]-[#6](-[#6])=[#8]",
+  "representative_name": "Sulfonamide (protonated amine)",
+  "member_smarts": [
+   "[#6]-[#7+]-[#16](=[#8])(=[#8])-[#7-]-[#6](-[#6])=[#8]",
+   "[#6]-[#7+]-[#6](=[#8])-[#7-]-[#16](=[#8])(=[#8])-[#7+]-[#6]",
+   "[#6]-[#7+]-[#6](=[#8])-[#7-]-[#16](-[#6])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "C[NH2+]S(=O)(=O)[N-]C(C)=O",
+   "C[NH2+]C(=O)[N-]S(=O)(=O)[NH2+]C",
+   "C[NH2+]C(=O)[N-]S(C)(=O)=O"
+  ],
+  "member_n": [
+   8,
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 26,
+  "size": 2,
+  "total_n_pairs": 10,
+  "representative_smiles": "CNC(=O)OC",
+  "representative_smarts": "[#6]-[#7]-[#6](=[#8])-[#8]-[#6]",
+  "representative_name": "Carbamate",
+  "member_smarts": [
+   "[#6]-[#7]-[#6](=[#8])-[#8]-[#6]",
+   "[#6]-[#8]-[#6](=[#8])-[#7]-[#6]"
+  ],
+  "member_smiles": [
+   "CNC(=O)OC",
+   "COC(=O)NC"
+  ],
+  "member_n": [
+   9,
+   1
+  ]
+ },
+ {
+  "cluster_id": 27,
+  "size": 2,
+  "total_n_pairs": 10,
+  "representative_smiles": "O=C([O-])C(=O)[O-]",
+  "representative_smarts": "[#8]=[#6](-[#8-])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6](-[#8-])-[#6](=[#8])-[#8-]",
+   "[#8]=[#6](-[#8-])-[#8-]"
+  ],
+  "member_smiles": [
+   "O=C([O-])C(=O)[O-]",
+   "O=C([O-])[O-]"
+  ],
+  "member_n": [
+   6,
+   4
+  ]
+ },
+ {
+  "cluster_id": 28,
+  "size": 1,
+  "total_n_pairs": 10,
+  "representative_smiles": "c1nnn[n-]1",
+  "representative_smarts": "[#6]1:[#7]:[#7]:[#7]:[#7-]:1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]1:[#7]:[#7]:[#7]:[#7-]:1"
+  ],
+  "member_smiles": [
+   "c1nnn[n-]1"
+  ],
+  "member_n": [
+   10
+  ]
+ },
+ {
+  "cluster_id": 29,
+  "size": 1,
+  "total_n_pairs": 9,
+  "representative_smiles": "cF",
+  "representative_smarts": "[#6]-[#9]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#9]"
+  ],
+  "member_smiles": [
+   "cF"
+  ],
+  "member_n": [
+   9
+  ]
+ },
+ {
+  "cluster_id": 30,
+  "size": 1,
+  "total_n_pairs": 9,
+  "representative_smiles": "CNOS(=O)(=O)[O-]",
+  "representative_smarts": "[#6]-[#7]-[#8]-[#16](=[#8])(=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#8]-[#16](=[#8])(=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CNOS(=O)(=O)[O-]"
+  ],
+  "member_n": [
+   9
+  ]
+ },
+ {
+  "cluster_id": 31,
+  "size": 3,
+  "total_n_pairs": 8,
+  "representative_smiles": "COC1=C(C)C(=O)C(=CC1=O)NC(=O)C(C)=CC=CC",
+  "representative_smarts": "[#6]-[#8]-[#6]1=[#6](-[#6])-[#6](=[#8])-[#6](=[#6]-[#6]-1=[#8])-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]=[#6]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6]1=[#6](-[#6])-[#6](=[#8])-[#6](=[#6]-[#6]-1=[#8])-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]=[#6]-[#6]",
+   "[#6]-[#6]1=[#6](-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]=[#6]-[#6])-[#6](=[#8])-[#6](=[#6](-[#8]-[#6])-[#6]-1=[#8])-[#6]",
+   "[#6]-[#7+]-[#6]1=[#6](-[#6])-[#6](=[#8])-[#6](=[#6](-[#6])-[#6]-1=[#8])-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]=[#6]-[#6]"
+  ],
+  "member_smiles": [
+   "COC1=C(C)C(=O)C(=CC1=O)NC(=O)C(C)=CC=CC",
+   "cC1=C(NC(=O)C(C)=CC=CC)C(=O)C(=C(OC)C1=O)C",
+   "C[NH2+]C1=C(C)C(=O)C(=C(C)C1=O)NC(=O)C(C)=CC=CC"
+  ],
+  "member_n": [
+   6,
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 32,
+  "size": 2,
+  "total_n_pairs": 8,
+  "representative_smiles": "cNS(c)(=O)=O",
+  "representative_smarts": "[#6]-[#7]-[#16](-[#6])(=[#8])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#16](-[#6])(=[#8])=[#8]",
+   "[#6]-[#16](=[#8])(=[#8])-[#7]-[#6]"
+  ],
+  "member_smiles": [
+   "cNS(c)(=O)=O",
+   "cS(=O)(=O)NC"
+  ],
+  "member_n": [
+   4,
+   4
+  ]
+ },
+ {
+  "cluster_id": 33,
+  "size": 1,
+  "total_n_pairs": 8,
+  "representative_smiles": "cC(N)=O",
+  "representative_smarts": "[#6]-[#6](-[#7])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](-[#7])=[#8]"
+  ],
+  "member_smiles": [
+   "cC(N)=O"
+  ],
+  "member_n": [
+   8
+  ]
+ },
+ {
+  "cluster_id": 34,
+  "size": 1,
+  "total_n_pairs": 8,
+  "representative_smiles": "C[SH](O)O",
+  "representative_smarts": "[#6]-[#16](-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16](-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "C[SH](O)O"
+  ],
+  "member_n": [
+   8
+  ]
+ },
+ {
+  "cluster_id": 35,
+  "size": 2,
+  "total_n_pairs": 7,
+  "representative_smiles": "CO[C@H](O)C",
+  "representative_smarts": "[#6]-[#8]-[#6@H](-[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6@H](-[#8])-[#6]",
+   "[#6]-[#8]-[#6@@H](-[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "CO[C@H](O)C",
+   "CO[C@@H](O)C"
+  ],
+  "member_n": [
+   6,
+   1
+  ]
+ },
+ {
+  "cluster_id": 36,
+  "size": 2,
+  "total_n_pairs": 7,
+  "representative_smiles": "cC=CC(=O)[O-]",
+  "representative_smarts": "[#6]-[#6]=[#6]-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]=[#6]-[#6](=[#8])-[#8-]",
+   "[#8]=[#6](-[#8-])-[#6]=[#6]-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "cC=CC(=O)[O-]",
+   "O=C([O-])C=CC(=O)[O-]"
+  ],
+  "member_n": [
+   5,
+   2
+  ]
+ },
+ {
+  "cluster_id": 37,
+  "size": 1,
+  "total_n_pairs": 7,
+  "representative_smiles": "C[NH3+]",
+  "representative_smarts": "[#6]-[#7+]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]"
+  ],
+  "member_smiles": [
+   "C[NH3+]"
+  ],
+  "member_n": [
+   7
+  ]
+ },
+ {
+  "cluster_id": 38,
+  "size": 3,
+  "total_n_pairs": 6,
+  "representative_smiles": "CNC(O)NC",
+  "representative_smarts": "[#6]-[#7]-[#6](-[#8])-[#7]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6](-[#8])-[#7]-[#6]",
+   "[#6]-[#7]-[#6@H](-[#8])-[#7]-[#6]",
+   "[#6]-[#7]-[#6@@H](-[#8])-[#7]-[#6]"
+  ],
+  "member_smiles": [
+   "CNC(O)NC",
+   "CN[C@H](O)NC",
+   "CN[C@@H](O)NC"
+  ],
+  "member_n": [
+   4,
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 39,
+  "size": 2,
+  "total_n_pairs": 6,
+  "representative_smiles": "cnn(C)c",
+  "representative_smarts": "[#6]:[#7]:[#7](-[#6]):[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#7]:[#7](-[#6]):[#6]",
+   "[#6]-[#7](:[#6]):[#7]:[#6]"
+  ],
+  "member_smiles": [
+   "cnn(C)c",
+   "c-n(c)nc"
+  ],
+  "member_n": [
+   5,
+   1
+  ]
+ },
+ {
+  "cluster_id": 40,
+  "size": 1,
+  "total_n_pairs": 6,
+  "representative_smiles": "COS(N)(=O)=O",
+  "representative_smarts": "[#6]-[#8]-[#16](-[#7])(=[#8])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#16](-[#7])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "COS(N)(=O)=O"
+  ],
+  "member_n": [
+   6
+  ]
+ },
+ {
+  "cluster_id": 41,
+  "size": 2,
+  "total_n_pairs": 5,
+  "representative_smiles": "COC(C)=O",
+  "representative_smarts": "[#6]-[#8]-[#6](-[#6])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6](-[#6])=[#8]",
+   "[#6]-[#6](=[#8])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "COC(C)=O",
+   "cC(=O)OC"
+  ],
+  "member_n": [
+   4,
+   1
+  ]
+ },
+ {
+  "cluster_id": 42,
+  "size": 2,
+  "total_n_pairs": 5,
+  "representative_smiles": "cS(=O)(=O)[N@H+](C)C",
+  "representative_smarts": "[#6]-[#16](=[#8])(=[#8])-[#7@H+](-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16](=[#8])(=[#8])-[#7@H+](-[#6])-[#6]",
+   "[#6]-[#16](=[#8])(=[#8])-[#7+](-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "cS(=O)(=O)[N@H+](C)C",
+   "cS(=O)(=O)[NH+](C)C"
+  ],
+  "member_n": [
+   3,
+   2
+  ]
+ },
+ {
+  "cluster_id": 43,
+  "size": 1,
+  "total_n_pairs": 5,
+  "representative_smiles": "CC(=O)NO",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#7]-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#7]-[#8]"
+  ],
+  "member_smiles": [
+   "CC(=O)NO"
+  ],
+  "member_n": [
+   5
+  ]
+ },
+ {
+  "cluster_id": 44,
+  "size": 1,
+  "total_n_pairs": 5,
+  "representative_smiles": "O=C1NCCN1",
+  "representative_smarts": "[#8]=[#6]1-[#7]-[#6]-[#6]-[#7]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6]1-[#7]-[#6]-[#6]-[#7]-1"
+  ],
+  "member_smiles": [
+   "O=C1NCCN1"
+  ],
+  "member_n": [
+   5
+  ]
+ },
+ {
+  "cluster_id": 45,
+  "size": 3,
+  "total_n_pairs": 4,
+  "representative_smiles": "cn1cC(=O)[N@@H+](C)[C@@H](C)[N@@H+]1C",
+  "representative_smarts": "[#6]:[#7]1:[#6]-[#6](=[#8])-[#7@@H+](-[#6])-[#6@@H](-[#6])-[#7@@H+]-1-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#7]1:[#6]-[#6](=[#8])-[#7@@H+](-[#6])-[#6@@H](-[#6])-[#7@@H+]-1-[#6]",
+   "[#6]:[#7]1:[#6]-[#6](=[#8])-[#7@@H+](-[#6])-[#6@H](-[#6])-[#7@@H+]-1-[#6]",
+   "[#6]:[#7]1:[#6]-[#6](=[#8])-[#7+](-[#6])-[#6@@H](-[#6])-[#7@@H+]-1-[#6]"
+  ],
+  "member_smiles": [
+   "cn1cC(=O)[N@@H+](C)[C@@H](C)[N@@H+]1C",
+   "cn1cC(=O)[N@@H+](C)[C@H](C)[N@@H+]1C",
+   "cn1cC(=O)[NH+](C)[C@@H](C)[N@@H+]1C"
+  ],
+  "member_n": [
+   2,
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 46,
+  "size": 2,
+  "total_n_pairs": 4,
+  "representative_smiles": "C=C1CS[C@H]([C@@](C=O)(NC(C)=O)OC)N=C1C(=O)[O-]",
+  "representative_smarts": "[#6]=[#6]1-[#6]-[#16]-[#6@H](-[#6@@](-[#6]=[#8])(-[#7]-[#6](-[#6])=[#8])-[#8]-[#6])-[#7]=[#6]-1-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]=[#6]1-[#6]-[#16]-[#6@H](-[#6@@](-[#6]=[#8])(-[#7]-[#6](-[#6])=[#8])-[#8]-[#6])-[#7]=[#6]-1-[#6](=[#8])-[#8-]",
+   "[#6]=[#6]1-[#6]-[#8]-[#6@H](-[#6@@](-[#6]=[#8])(-[#7]-[#6](-[#6])=[#8])-[#8]-[#6])-[#7]=[#6]-1-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "C=C1CS[C@H]([C@@](C=O)(NC(C)=O)OC)N=C1C(=O)[O-]",
+   "C=C1CO[C@H]([C@@](C=O)(NC(C)=O)OC)N=C1C(=O)[O-]"
+  ],
+  "member_n": [
+   3,
+   1
+  ]
+ },
+ {
+  "cluster_id": 47,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "N#C[S-]",
+  "representative_smarts": "[#7]#[#6]-[#16-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#7]#[#6]-[#16-]"
+  ],
+  "member_smiles": [
+   "N#C[S-]"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 48,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "Cn1ccnn1",
+  "representative_smarts": "[#6]-[#7]1:[#6]:[#6]:[#7]:[#7]:1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]1:[#6]:[#6]:[#7]:[#7]:1"
+  ],
+  "member_smiles": [
+   "Cn1ccnn1"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 49,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "CC(O)O",
+  "representative_smarts": "[#6]-[#6](-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "CC(O)O"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 50,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "cnoc",
+  "representative_smarts": "[#6]:[#7]:[#8]:[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#7]:[#8]:[#6]"
+  ],
+  "member_smiles": [
+   "cnoc"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 51,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "O=S(=O)(O)[S-]",
+  "representative_smarts": "[#8]=[#16](=[#8])(-[#8])-[#16-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#16](=[#8])(-[#8])-[#16-]"
+  ],
+  "member_smiles": [
+   "O=S(=O)(O)[S-]"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 52,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "CC1NCCC(O)N1",
+  "representative_smarts": "[#6]-[#6]1-[#7]-[#6]-[#6]-[#6](-[#8])-[#7]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]1-[#7]-[#6]-[#6]-[#6](-[#8])-[#7]-1"
+  ],
+  "member_smiles": [
+   "CC1NCCC(O)N1"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 53,
+  "size": 1,
+  "total_n_pairs": 4,
+  "representative_smiles": "O=CC=CC=O",
+  "representative_smarts": "[#8]=[#6]-[#6]=[#6]-[#6]=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6]-[#6]=[#6]-[#6]=[#8]"
+  ],
+  "member_smiles": [
+   "O=CC=CC=O"
+  ],
+  "member_n": [
+   4
+  ]
+ },
+ {
+  "cluster_id": 54,
+  "size": 2,
+  "total_n_pairs": 3,
+  "representative_smiles": "cN1N=C(C)CC1=O",
+  "representative_smarts": "[#6]-[#7]1-[#7]=[#6](-[#6])-[#6]-[#6]-1=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]1-[#7]=[#6](-[#6])-[#6]-[#6]-1=[#8]",
+   "[#6]-[#6]1=[#7]-[#7](-[#6])-[#6](=[#8])-[#6]-1"
+  ],
+  "member_smiles": [
+   "cN1N=C(C)CC1=O",
+   "cC1=NN(c)C(=O)C1"
+  ],
+  "member_n": [
+   2,
+   1
+  ]
+ },
+ {
+  "cluster_id": 55,
+  "size": 1,
+  "total_n_pairs": 3,
+  "representative_smiles": "[O]=[V]([OH])([OH])[OH]",
+  "representative_smarts": "[#8]=[V](-[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[V](-[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "[O]=[V]([OH])([OH])[OH]"
+  ],
+  "member_n": [
+   3
+  ]
+ },
+ {
+  "cluster_id": 56,
+  "size": 1,
+  "total_n_pairs": 3,
+  "representative_smiles": "CN",
+  "representative_smarts": "[#6]-[#7]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]"
+  ],
+  "member_smiles": [
+   "CN"
+  ],
+  "member_n": [
+   3
+  ]
+ },
+ {
+  "cluster_id": 57,
+  "size": 1,
+  "total_n_pairs": 3,
+  "representative_smiles": "C[N+](=O)[O-]",
+  "representative_smarts": "[#6]-[#7+](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "C[N+](=O)[O-]"
+  ],
+  "member_n": [
+   3
+  ]
+ },
+ {
+  "cluster_id": 58,
+  "size": 1,
+  "total_n_pairs": 3,
+  "representative_smiles": "CNC(N)=O",
+  "representative_smarts": "[#6]-[#7]-[#6](-[#7])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6](-[#7])=[#8]"
+  ],
+  "member_smiles": [
+   "CNC(N)=O"
+  ],
+  "member_n": [
+   3
+  ]
+ },
+ {
+  "cluster_id": 59,
+  "size": 1,
+  "total_n_pairs": 3,
+  "representative_smiles": "cBO",
+  "representative_smarts": "[#6]-[#5]-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#5]-[#8]"
+  ],
+  "member_smiles": [
+   "cBO"
+  ],
+  "member_n": [
+   3
+  ]
+ },
+ {
+  "cluster_id": 60,
+  "size": 1,
+  "total_n_pairs": 3,
+  "representative_smiles": "CNS(=O)(=O)[O-]",
+  "representative_smarts": "[#6]-[#7]-[#16](=[#8])(=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#16](=[#8])(=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CNS(=O)(=O)[O-]"
+  ],
+  "member_n": [
+   3
+  ]
+ },
+ {
+  "cluster_id": 61,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "C[NH2+]C1=C(C)C(=O)C(=CC1=O)NC(=O)C(C)=CC=CC",
+  "representative_smarts": "[#6]-[#7+]-[#6]1=[#6](-[#6])-[#6](=[#8])-[#6](=[#6]-[#6]-1=[#8])-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]=[#6]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]-[#6]1=[#6](-[#6])-[#6](=[#8])-[#6](=[#6]-[#6]-1=[#8])-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]=[#6]-[#6]"
+  ],
+  "member_smiles": [
+   "C[NH2+]C1=C(C)C(=O)C(=CC1=O)NC(=O)C(C)=CC=CC"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 62,
+  "size": 2,
+  "total_n_pairs": 2,
+  "representative_smiles": "CO[C@](C)(C(=O)[O-])OC",
+  "representative_smarts": "[#6]-[#8]-[#6@](-[#6])(-[#6](=[#8])-[#8-])-[#8]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6@](-[#6])(-[#6](=[#8])-[#8-])-[#8]-[#6]",
+   "[#6]-[#8]-[#6@@](-[#6])(-[#6](=[#8])-[#8-])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "CO[C@](C)(C(=O)[O-])OC",
+   "CO[C@@](C)(C(=O)[O-])OC"
+  ],
+  "member_n": [
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 63,
+  "size": 2,
+  "total_n_pairs": 2,
+  "representative_smiles": "CN[C@H](C)O",
+  "representative_smarts": "[#6]-[#7]-[#6@H](-[#6])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6@H](-[#6])-[#8]",
+   "[#6]-[#6](-[#8])-[#7]-[#6]"
+  ],
+  "member_smiles": [
+   "CN[C@H](C)O",
+   "CC(O)NC"
+  ],
+  "member_n": [
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 64,
+  "size": 2,
+  "total_n_pairs": 2,
+  "representative_smiles": "CC([O-])O",
+  "representative_smarts": "[#6]-[#6](-[#8-])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](-[#8-])-[#8]",
+   "[#6]-[#6@@H](-[#8-])-[#8]"
+  ],
+  "member_smiles": [
+   "CC([O-])O",
+   "C[C@@H]([O-])O"
+  ],
+  "member_n": [
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 65,
+  "size": 2,
+  "total_n_pairs": 2,
+  "representative_smiles": "CN(C)CO",
+  "representative_smarts": "[#6]-[#7](-[#6])-[#6]-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7](-[#6])-[#6]-[#8]",
+   "[#6]-[#7](-[#6]-[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "CN(C)CO",
+   "CN(CO)C"
+  ],
+  "member_n": [
+   1,
+   1
+  ]
+ },
+ {
+  "cluster_id": 66,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "CNS(N)(=O)=O",
+  "representative_smarts": "[#6]-[#7]-[#16](-[#7])(=[#8])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#16](-[#7])(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "CNS(N)(=O)=O"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 67,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "[N-]=[N+]=[N-]",
+  "representative_smarts": "[#7-]=[#7+]=[#7-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#7-]=[#7+]=[#7-]"
+  ],
+  "member_smiles": [
+   "[N-]=[N+]=[N-]"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 68,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "CC(=CC(=O)[O-])C(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](=[#6]-[#6](=[#8])-[#8-])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#6]-[#6](=[#8])-[#8-])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CC(=CC(=O)[O-])C(=O)[O-]"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 69,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "cNC(=O)C(C)=CC",
+  "representative_smarts": "[#6]-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6](=[#8])-[#6](-[#6])=[#6]-[#6]"
+  ],
+  "member_smiles": [
+   "cNC(=O)C(C)=CC"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 70,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "COS(=O)(=O)[O-]",
+  "representative_smarts": "[#6]-[#8]-[#16](=[#8])(=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#16](=[#8])(=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "COS(=O)(=O)[O-]"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 71,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "CC(=O)C=C(O)C(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#6]=[#6](-[#8])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#6]=[#6](-[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CC(=O)C=C(O)C(=O)[O-]"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 72,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "C[N+](C)(C)O",
+  "representative_smarts": "[#6]-[#7+](-[#6])(-[#6])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+](-[#6])(-[#6])-[#8]"
+  ],
+  "member_smiles": [
+   "C[N+](C)(C)O"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 73,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "O=C1OCC([O-])=C1O",
+  "representative_smarts": "[#8]=[#6]1-[#8]-[#6]-[#6](-[#8-])=[#6]-1-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6]1-[#8]-[#6]-[#6](-[#8-])=[#6]-1-[#8]"
+  ],
+  "member_smiles": [
+   "O=C1OCC([O-])=C1O"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 74,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "OS(O)(O)O",
+  "representative_smarts": "[#8]-[#16](-[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]-[#16](-[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "OS(O)(O)O"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 75,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "OCO",
+  "representative_smarts": "[#8]-[#6]-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]-[#6]-[#8]"
+  ],
+  "member_smiles": [
+   "OCO"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 76,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "cC=CC(=O)C=C(O)C(=O)[O-]",
+  "representative_smarts": "[#6]-[#6]=[#6]-[#6](=[#8])-[#6]=[#6](-[#8])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]=[#6]-[#6](=[#8])-[#6]=[#6](-[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "cC=CC(=O)C=C(O)C(=O)[O-]"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 77,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "c1nn[n-]n1",
+  "representative_smarts": "[#6]1:[#7]:[#7]:[#7-]:[#7]:1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]1:[#7]:[#7]:[#7-]:[#7]:1"
+  ],
+  "member_smiles": [
+   "c1nn[n-]n1"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 78,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "cC1=C2C=C(O)C(=O)C=C2CC1",
+  "representative_smarts": "[#6]-[#6]1=[#6]2-[#6]=[#6](-[#8])-[#6](=[#8])-[#6]=[#6]-2-[#6]-[#6]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]1=[#6]2-[#6]=[#6](-[#8])-[#6](=[#8])-[#6]=[#6]-2-[#6]-[#6]-1"
+  ],
+  "member_smiles": [
+   "cC1=C2C=C(O)C(=O)C=C2CC1"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 79,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "cC=C1SC(=O)[N-]C1=O",
+  "representative_smarts": "[#6]-[#6]=[#6]1-[#16]-[#6](=[#8])-[#7-]-[#6]-1=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]=[#6]1-[#16]-[#6](=[#8])-[#7-]-[#6]-1=[#8]"
+  ],
+  "member_smiles": [
+   "cC=C1SC(=O)[N-]C1=O"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 80,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "coc",
+  "representative_smarts": "[#6]:[#8]:[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#8]:[#6]"
+  ],
+  "member_smiles": [
+   "coc"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 81,
+  "size": 1,
+  "total_n_pairs": 2,
+  "representative_smiles": "cC1=NC(=O)C(O)=CC1",
+  "representative_smarts": "[#6]-[#6]1=[#7]-[#6](=[#8])-[#6](-[#8])=[#6]-[#6]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]1=[#7]-[#6](=[#8])-[#6](-[#8])=[#6]-[#6]-1"
+  ],
+  "member_smiles": [
+   "cC1=NC(=O)C(O)=CC1"
+  ],
+  "member_n": [
+   2
+  ]
+ },
+ {
+  "cluster_id": 82,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cn[n+](c)c",
+  "representative_smarts": "[#6]:[#7]:[#7+](:[#6]):[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#7]:[#7+](:[#6]):[#6]"
+  ],
+  "member_smiles": [
+   "cn[n+](c)c"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 83,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "O=C1ccNS(=O)(=O)[N-]1",
+  "representative_smarts": "[#8]=[#6]1-[#6]:[#6]-[#7]-[#16](=[#8])(=[#8])-[#7-]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6]1-[#6]:[#6]-[#7]-[#16](=[#8])(=[#8])-[#7-]-1"
+  ],
+  "member_smiles": [
+   "O=C1ccNS(=O)(=O)[N-]1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 84,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "O=C1NCCO1",
+  "representative_smarts": "[#8]=[#6]1-[#7]-[#6]-[#6]-[#8]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6]1-[#7]-[#6]-[#6]-[#8]-1"
+  ],
+  "member_smiles": [
+   "O=C1NCCO1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 85,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[O]=[Mo](=[O])([OH])[OH]",
+  "representative_smarts": "[#8]=[Mo](=[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[Mo](=[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "[O]=[Mo](=[O])([OH])[OH]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 86,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[O]=[W](=[O])([OH])[OH]",
+  "representative_smarts": "[#8]=[W](=[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[W](=[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "[O]=[W](=[O])([OH])[OH]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 87,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C=C1CS[C@H](C)N=C1C(=O)[O-]",
+  "representative_smarts": "[#6]=[#6]1-[#6]-[#16]-[#6@H](-[#6])-[#7]=[#6]-1-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]=[#6]1-[#6]-[#16]-[#6@H](-[#6])-[#7]=[#6]-1-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "C=C1CS[C@H](C)N=C1C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 88,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CO[C@](C)(C(O)O)OC",
+  "representative_smarts": "[#6]-[#8]-[#6@](-[#6])(-[#6](-[#8])-[#8])-[#8]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6@](-[#6])(-[#6](-[#8])-[#8])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "CO[C@](C)(C(O)O)OC"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 89,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "c[n-][n-]c",
+  "representative_smarts": "[#6]:[#7-]:[#7-]:[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]:[#7-]:[#7-]:[#6]"
+  ],
+  "member_smiles": [
+   "c[n-][n-]c"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 90,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[O]=[V@TB8]1([OH])([OH])[O]CC[O]1",
+  "representative_smarts": "[#8]=[V]1(-[#8])(-[#8])-[#8]-[#6]-[#6]-[#8]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[V]1(-[#8])(-[#8])-[#8]-[#6]-[#6]-[#8]-1"
+  ],
+  "member_smiles": [
+   "[O]=[V@TB8]1([OH])([OH])[O]CC[O]1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 91,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[NH+](C)C",
+  "representative_smarts": "[#6]-[#7+](-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+](-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "C[NH+](C)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 92,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CC(=NO)C(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](=[#7]-[#8])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#7]-[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CC(=NO)C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 93,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CSC1=C(C(=O)[O-])[NH2+]CC1",
+  "representative_smarts": "[#6]-[#16]-[#6]1=[#6](-[#6](=[#8])-[#8-])-[#7+]-[#6]-[#6]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16]-[#6]1=[#6](-[#6](=[#8])-[#8-])-[#7+]-[#6]-[#6]-1"
+  ],
+  "member_smiles": [
+   "CSC1=C(C(=O)[O-])[NH2+]CC1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 94,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cO[C@@H](C)OC",
+  "representative_smarts": "[#6]-[#8]-[#6@@H](-[#6])-[#8]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6@@H](-[#6])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "cO[C@@H](C)OC"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 95,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "O=C([O-])C1=CC(=S)C=CC1",
+  "representative_smarts": "[#8]=[#6](-[#8-])-[#6]1=[#6]-[#6](=[#16])-[#6]=[#6]-[#6]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6](-[#8-])-[#6]1=[#6]-[#6](=[#16])-[#6]=[#6]-[#6]-1"
+  ],
+  "member_smiles": [
+   "O=C([O-])C1=CC(=S)C=CC1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 96,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "O=C([O-])C1=C(C(=O)[O-])N=CC(=S)C1",
+  "representative_smarts": "[#8]=[#6](-[#8-])-[#6]1=[#6](-[#6](=[#8])-[#8-])-[#7]=[#6]-[#6](=[#16])-[#6]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6](-[#8-])-[#6]1=[#6](-[#6](=[#8])-[#8-])-[#7]=[#6]-[#6](=[#16])-[#6]-1"
+  ],
+  "member_smiles": [
+   "O=C([O-])C1=C(C(=O)[O-])N=CC(=S)C1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 97,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CC(C=CC(=C(C)C)C)=CC=CC(C)=CC(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](-[#6]=[#6]-[#6](=[#6](-[#6])-[#6])-[#6])=[#6]-[#6]=[#6]-[#6](-[#6])=[#6]-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](-[#6]=[#6]-[#6](=[#6](-[#6])-[#6])-[#6])=[#6]-[#6]=[#6]-[#6](-[#6])=[#6]-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CC(C=CC(=C(C)C)C)=CC=CC(C)=CC(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 98,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[OH][W@OH21]([OH])([OH])([OH])[OH]",
+  "representative_smarts": "[#8]-[W](-[#8])(-[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]-[W](-[#8])(-[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "[OH][W@OH21]([OH])([OH])([OH])[OH]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 99,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CC(C)=CC(C)=CC(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](-[#6])=[#6]-[#6](-[#6])=[#6]-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](-[#6])=[#6]-[#6](-[#6])=[#6]-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CC(C)=CC(C)=CC(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 100,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cS(O)(O)[NH2+]C",
+  "representative_smarts": "[#6]-[#16](-[#8])(-[#8])-[#7+]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16](-[#8])(-[#8])-[#7+]-[#6]"
+  ],
+  "member_smiles": [
+   "cS(O)(O)[NH2+]C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 101,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[N@H+](S(=O)(=O)[N-]C(=O)OC)C",
+  "representative_smarts": "[#6]-[#7@H+](-[#16](=[#8])(=[#8])-[#7-]-[#6](=[#8])-[#8]-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7@H+](-[#16](=[#8])(=[#8])-[#7-]-[#6](=[#8])-[#8]-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "C[N@H+](S(=O)(=O)[N-]C(=O)OC)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 102,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CN(C)C(O)C",
+  "representative_smarts": "[#6]-[#7](-[#6])-[#6](-[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7](-[#6])-[#6](-[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "CN(C)C(O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 103,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cNC(=O)n(c)nc",
+  "representative_smarts": "[#6]-[#7]-[#6](=[#8])-[#7](:[#6]):[#7]:[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6](=[#8])-[#7](:[#6]):[#7]:[#6]"
+  ],
+  "member_smiles": [
+   "cNC(=O)n(c)nc"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 104,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cC(=O)n(c)nc",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#7](:[#6]):[#7]:[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#7](:[#6]):[#7]:[#6]"
+  ],
+  "member_smiles": [
+   "cC(=O)n(c)nc"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 105,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cN(C)C(=O)C",
+  "representative_smarts": "[#6]-[#7](-[#6])-[#6](=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7](-[#6])-[#6](=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "cN(C)C(=O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 106,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[O]=[V]1([OH])([OH])[O][V]12(=[O])([OH])[O][V]21(=[O])([OH])[O][V]1(=[O])([OH])[OH]",
+  "representative_smarts": "[#8]=[V]1(-[#8])(-[#8])-[#8]-[V]-12(=[#8])(-[#8])-[#8]-[V]-21(=[#8])(-[#8])-[#8]-[V]-1(=[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[V]1(-[#8])(-[#8])-[#8]-[V]-12(=[#8])(-[#8])-[#8]-[V]-21(=[#8])(-[#8])-[#8]-[V]-1(=[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "[O]=[V]1([OH])([OH])[O][V]12(=[O])([OH])[O][V]21(=[O])([OH])[O][V]1(=[O])([OH])[OH]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 107,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "c[NH2+]C=C(c)C(=O)C",
+  "representative_smarts": "[#6]-[#7+]-[#6]=[#6](-[#6])-[#6](=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]-[#6]=[#6](-[#6])-[#6](=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "c[NH2+]C=C(c)C(=O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 108,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cC1=C2C=C(O)C(=O)C=C2[C@H]2O[C@@]12C",
+  "representative_smarts": "[#6]-[#6]1=[#6]2-[#6]=[#6](-[#8])-[#6](=[#8])-[#6]=[#6]-2-[#6@H]2-[#8]-[#6@@]-1-2-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]1=[#6]2-[#6]=[#6](-[#8])-[#6](=[#8])-[#6]=[#6]-2-[#6@H]2-[#8]-[#6@@]-1-2-[#6]"
+  ],
+  "member_smiles": [
+   "cC1=C2C=C(O)C(=O)C=C2[C@H]2O[C@@]12C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 109,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[O][V@TB7]([OH])([OH])([OH])[OH]",
+  "representative_smarts": "[#6]-[#8]-[V](-[#8])(-[#8])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[V](-[#8])(-[#8])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "C[O][V@TB7]([OH])([OH])([OH])[OH]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 110,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C=C(C)C(=O)[O-]",
+  "representative_smarts": "[#6]=[#6](-[#6])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]=[#6](-[#6])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "C=C(C)C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 111,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[NH3+]C(=CC(=O)[O-])C(=O)[O-]",
+  "representative_smarts": "[#7+]-[#6](=[#6]-[#6](=[#8])-[#8-])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#7+]-[#6](=[#6]-[#6](=[#8])-[#8-])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "[NH3+]C(=CC(=O)[O-])C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 112,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CC(=N[C@H](C)O)C(=O)[O-]",
+  "representative_smarts": "[#6]-[#6](=[#7]-[#6@H](-[#6])-[#8])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#7]-[#6@H](-[#6])-[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "CC(=N[C@H](C)O)C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 113,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[C@H](O)N[C@](C)(O)C(=O)[O-]",
+  "representative_smarts": "[#6]-[#6@H](-[#8])-[#7]-[#6@](-[#6])(-[#8])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6@H](-[#8])-[#7]-[#6@](-[#6])(-[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "C[C@H](O)N[C@](C)(O)C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 114,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "Cn1ncnn1",
+  "representative_smarts": "[#6]-[#7]1:[#7]:[#6]:[#7]:[#7]:1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]1:[#7]:[#6]:[#7]:[#7]:1"
+  ],
+  "member_smiles": [
+   "Cn1ncnn1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 115,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "O=C1ccS(=O)(=O)[N-]1",
+  "representative_smarts": "[#8]=[#6]1-[#6]:[#6]-[#16](=[#8])(=[#8])-[#7-]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]=[#6]1-[#6]:[#6]-[#16](=[#8])(=[#8])-[#7-]-1"
+  ],
+  "member_smiles": [
+   "O=C1ccS(=O)(=O)[N-]1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 116,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CC(=O)NC(=O)C",
+  "representative_smarts": "[#6]-[#6](=[#8])-[#7]-[#6](=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](=[#8])-[#7]-[#6](=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "CC(=O)NC(=O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 117,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[NH+]1CCOC1=O",
+  "representative_smarts": "[#6]-[#7+]1-[#6]-[#6]-[#8]-[#6]-1=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]1-[#6]-[#6]-[#8]-[#6]-1=[#8]"
+  ],
+  "member_smiles": [
+   "C[NH+]1CCOC1=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 118,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[N@H+]1C(=O)ccS1(=O)=O",
+  "representative_smarts": "[#6]-[#7@H+]1-[#6](=[#8])-[#6]:[#6]-[#16]-1(=[#8])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7@H+]1-[#6](=[#8])-[#6]:[#6]-[#16]-1(=[#8])=[#8]"
+  ],
+  "member_smiles": [
+   "C[N@H+]1C(=O)ccS1(=O)=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 119,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[NH+]1C(=O)ccC1=O",
+  "representative_smarts": "[#6]-[#7+]1-[#6](=[#8])-[#6]:[#6]-[#6]-1=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]1-[#6](=[#8])-[#6]:[#6]-[#6]-1=[#8]"
+  ],
+  "member_smiles": [
+   "C[NH+]1C(=O)ccC1=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 120,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[N@H+](C(N)=O)C",
+  "representative_smarts": "[#6]-[#7@H+](-[#6](-[#7])=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7@H+](-[#6](-[#7])=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "C[N@H+](C(N)=O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 121,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "c[S@@](=O)C",
+  "representative_smarts": "[#6]-[#16@@](=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#16@@](=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "c[S@@](=O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 122,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "COC(N)=O",
+  "representative_smarts": "[#6]-[#8]-[#6](-[#7])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6](-[#7])=[#8]"
+  ],
+  "member_smiles": [
+   "COC(N)=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 123,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "NC(=O)C(=O)[O-]",
+  "representative_smarts": "[#7]-[#6](=[#8])-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#7]-[#6](=[#8])-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "NC(=O)C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 124,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CNC(=O)[N@@H+](C)C",
+  "representative_smarts": "[#6]-[#7]-[#6](=[#8])-[#7@@H+](-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6](=[#8])-[#7@@H+](-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "CNC(=O)[N@@H+](C)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 125,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CNC(=O)C1=[NH+]ccS(=O)(=O)N1",
+  "representative_smarts": "[#6]-[#7]-[#6](=[#8])-[#6]1=[#7+]-[#6]:[#6]-[#16](=[#8])(=[#8])-[#7]-1",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6](=[#8])-[#6]1=[#7+]-[#6]:[#6]-[#16](=[#8])(=[#8])-[#7]-1"
+  ],
+  "member_smiles": [
+   "CNC(=O)C1=[NH+]ccS(=O)(=O)N1"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 126,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CNS(O)(O)NC(C)N",
+  "representative_smarts": "[#6]-[#7]-[#16](-[#8])(-[#8])-[#7]-[#6](-[#6])-[#7]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#16](-[#8])(-[#8])-[#7]-[#6](-[#6])-[#7]"
+  ],
+  "member_smiles": [
+   "CNS(O)(O)NC(C)N"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 127,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cNS(=O)(=O)NC",
+  "representative_smarts": "[#6]-[#7]-[#16](=[#8])(=[#8])-[#7]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#16](=[#8])(=[#8])-[#7]-[#6]"
+  ],
+  "member_smiles": [
+   "cNS(=O)(=O)NC"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 128,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "OB(O)O",
+  "representative_smarts": "[#8]-[#5](-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#8]-[#5](-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "OB(O)O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 129,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "NC(N)=O",
+  "representative_smarts": "[#7]-[#6](-[#7])=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#7]-[#6](-[#7])=[#8]"
+  ],
+  "member_smiles": [
+   "NC(N)=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 130,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CNS(=O)(=O)OC",
+  "representative_smarts": "[#6]-[#7]-[#16](=[#8])(=[#8])-[#8]-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#16](=[#8])(=[#8])-[#8]-[#6]"
+  ],
+  "member_smiles": [
+   "CNS(=O)(=O)OC"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 131,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CC(C(=O)[O-])=NC=C(C=O)C",
+  "representative_smarts": "[#6]-[#6](-[#6](=[#8])-[#8-])=[#7]-[#6]=[#6](-[#6]=[#8])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6](-[#6](=[#8])-[#8-])=[#7]-[#6]=[#6](-[#6]=[#8])-[#6]"
+  ],
+  "member_smiles": [
+   "CC(C(=O)[O-])=NC=C(C=O)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 132,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[NH2+]C=CC=O",
+  "representative_smarts": "[#6]-[#7+]-[#6]=[#6]-[#6]=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]-[#6]=[#6]-[#6]=[#8]"
+  ],
+  "member_smiles": [
+   "C[NH2+]C=CC=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 133,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CNCO",
+  "representative_smarts": "[#6]-[#7]-[#6]-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]-[#6]-[#8]"
+  ],
+  "member_smiles": [
+   "CNCO"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 134,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cC=NO",
+  "representative_smarts": "[#6]-[#6]=[#7]-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#6]=[#7]-[#8]"
+  ],
+  "member_smiles": [
+   "cC=NO"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 135,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "CO[C@H](O)N(C)C",
+  "representative_smarts": "[#6]-[#8]-[#6@H](-[#8])-[#7](-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#8]-[#6@H](-[#8])-[#7](-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "CO[C@H](O)N(C)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 136,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "[C-]#N",
+  "representative_smarts": "[#6-]#[#7]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6-]#[#7]"
+  ],
+  "member_smiles": [
+   "[C-]#N"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 137,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C=CC(=O)[NH+](C)C",
+  "representative_smarts": "[#6]=[#6]-[#6](=[#8])-[#7+](-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]=[#6]-[#6](=[#8])-[#7+](-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "C=CC(=O)[NH+](C)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 138,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "c[NH2+]C=C1CCOC1=O",
+  "representative_smarts": "[#6]-[#7+]-[#6]=[#6]1-[#6]-[#6]-[#8]-[#6]-1=[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]-[#6]=[#6]1-[#6]-[#6]-[#8]-[#6]-1=[#8]"
+  ],
+  "member_smiles": [
+   "c[NH2+]C=C1CCOC1=O"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 139,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "cN=C(C)C(=C(O)C)C",
+  "representative_smarts": "[#6]-[#7]=[#6](-[#6])-[#6](=[#6](-[#8])-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7]=[#6](-[#6])-[#6](=[#6](-[#8])-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "cN=C(C)C(=C(O)C)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 140,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[N+](C)(C)C",
+  "representative_smarts": "[#6]-[#7+](-[#6])(-[#6])-[#6]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+](-[#6])(-[#6])-[#6]"
+  ],
+  "member_smiles": [
+   "C[N+](C)(C)C"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 141,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[NH2+]C(=O)[O-]",
+  "representative_smarts": "[#6]-[#7+]-[#6](=[#8])-[#8-]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[#7+]-[#6](=[#8])-[#8-]"
+  ],
+  "member_smiles": [
+   "C[NH2+]C(=O)[O-]"
+  ],
+  "member_n": [
+   1
+  ]
+ },
+ {
+  "cluster_id": 142,
+  "size": 1,
+  "total_n_pairs": 1,
+  "representative_smiles": "C[Si](C)(O)O",
+  "representative_smarts": "[#6]-[Si](-[#6])(-[#8])-[#8]",
+  "representative_name": null,
+  "member_smarts": [
+   "[#6]-[Si](-[#6])(-[#8])-[#8]"
+  ],
+  "member_smiles": [
+   "C[Si](C)(O)O"
+  ],
+  "member_n": [
+   1
+  ]
+ }
+]

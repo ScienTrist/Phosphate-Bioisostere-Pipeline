@@ -1,0 +1,23 @@
+{
+  "features": [
+    "plif_no_vdw",
+    "plif_with_vdw",
+    "ref_bits",
+    "pocket_rmsd",
+    "min_phosphate_hit_dist"
+  ],
+  "intercept": -1.6640567865346154,
+  "coefficients": {
+    "plif_no_vdw": 1.4475589954865267,
+    "plif_with_vdw": 6.9729775790070025,
+    "ref_bits": 0.49323692252363094,
+    "pocket_rmsd": -2.0815718535080743,
+    "min_phosphate_hit_dist": -0.34695927218660205
+  },
+  "threshold": 0.5254845901765254,
+  "cv_auc_mean": 0.9561763817577772,
+  "cv_auc_std": 0.006775634488328921,
+  "n_labeled": 120,
+  "n_positive": 77,
+  "n_negative": 43
+}

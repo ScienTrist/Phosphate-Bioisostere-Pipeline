@@ -1,0 +1,53 @@
+__pycache__/
+*.pyc
+.idea/
+data/
+cache/
+results/
+
+# One-off side investigations and generated-data deliverables -- not part of
+# the maintained pipeline. Kept locally for provenance, not shipped.
+archive/
+/ProLIF_v2/_archive/
+/Triazole search/
+/boronic_serine_base/
+/covalent_isosteres/
+/phosphorus based ligands/
+/isostere_pocket_crosstab/*
+# ...except the inputs that kept scripts read
+!/isostere_pocket_crosstab/_combined_ref_manifest.csv
+!/isostere_pocket_crosstab/smarts_cluster_assignments.json
+!/isostere_pocket_crosstab/phosphate_hit_min_dist_3D_no_2.7_0.25_Xray_16_0.5_0.8_7.5_0.95_0.8.csv
+!/isostere_pocket_crosstab/compute_phosphate_hit_distance.py
+/lost_pairs_pymol/
+/DFMP69_pymol_package/
+/DFMP69_pymol_package.zip
+
+# Scratch/cache artifacts
+/_phase0a_refids.json
+/ProLIF_v2/scratch_tmalign_smoketest.json
+
+# Third-party TM-align binaries/source -- see docs/METHODOLOGY.md for the
+# official source; only the project's own setup scripts are tracked.
+/scripts/shell/TMalign
+/scripts/shell/TMalign_linux
+/scripts/shell/TMalign.cpp
+
+# Visualization/reporting scripts -- not needed to run the pipeline itself,
+# kept locally only. generate_highlighted_pngs.py and
+# render_highlighted_hits.py are NOT listed here despite being PNG-rendering
+# code: the kept datawarrior_exports/ import them.
+/pymol_browsers/
+/analysis/
+/ProLIF_v2/scripts/render_dataset_pngs.py
+/ProLIF_v2/scripts/render_ifg_group_gallery.py
+/pocket_types/scripts/plot_aa_type_category_frequencies.py
+/scripts/create_overlay.py
+/scripts/generate_visual_overlaps.py
+
+# The pair-review web app -- maintained as its own project, not shipped here.
+/ProLIF_v2/review_app/
+
+# Generated figures and the YASARA pair-viewer macro
+/figures/
+/Load_pair.mcr
